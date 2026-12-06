@@ -26,6 +26,7 @@ In-browser, auto-graded, or mentored practice - great when you want immediate fe
 - [4Geeks - Python beginner exercises](https://github.com/4GeeksAcademy/python-beginner-programming-exercises) - Interactive, auto-graded, with video walkthroughs.
 - [CheckiO](https://checkio.org/) - Solve Python tasks presented as games.
 - [Codecademy - Learn Python 3](https://www.codecademy.com/learn/learn-python-3) - Interactive lessons (free tier available).
+- [CosmoDex](https://www.cosmodex.in/) - Browser-based Python lessons and short exercises, with optional timed one-on-one coding battles.
 - [Exercism - Python track](https://exercism.org/tracks/python) - Free, with hundreds of exercises and volunteer mentoring.
 - [Futurecoder](https://futurecoder.io/) - Free, interactive intro with an in-browser debugger and hints.
 - [freeCodeCamp - Scientific Computing with Python](https://www.freecodecamp.org/learn/scientific-computing-with-python/) - Free, project-based.
