@@ -56,6 +56,7 @@ Gentle, well-structured starting points.
 - [CodingBat - Python](https://codingbat.com/python) - Small logic and string problems with instant checking.
 - [PYnative - Python Exercises](https://pynative.com/python-exercises-with-solutions/) - Topic-organized exercises and quizzes.
 - [Practice Python](https://www.practicepython.org/) - 30+ beginner exercises, each with a solution.
+- [CSV cleaning exercise by Alfido Tech](https://www.alfidotech.com/blog/python-skills-test-practice.html) — Validate rows and group totals in Python using sample data and a worked solution.
 - [w3resource - Python Exercises](https://www.w3resource.com/python-exercises/) - A large, categorized collection.
 
 ## Open-source exercise collections
