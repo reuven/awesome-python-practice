@@ -29,6 +29,7 @@ In-browser, auto-graded, or mentored practice - great when you want immediate fe
 - [Exercism - Python track](https://exercism.org/tracks/python) - Free, with hundreds of exercises and volunteer mentoring.
 - [Futurecoder](https://futurecoder.io/) - Free, interactive intro with an in-browser debugger and hints.
 - [freeCodeCamp - Scientific Computing with Python](https://www.freecodecamp.org/learn/scientific-computing-with-python/) - Free, project-based.
+- [Wovi Interactive CS & AI Labs](https://wovi.world/courses) - Zero-login browser Python exercises (21 free chapters, optional paid pass) covering algorithms, databases, networking, security, and AI.
 
 ## Coding challenges & competitive programming
 
