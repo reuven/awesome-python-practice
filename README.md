@@ -54,6 +54,7 @@ Short, repeatable exercises for honing fluency.
 Gentle, well-structured starting points.
 
 - [CodingBat - Python](https://codingbat.com/python) - Small logic and string problems with instant checking.
+- [Next Analytics Python Data Analytics Project](https://nextanalytics.net/resources/#Python_Data_Analytics_Project) - Free beginner sales-analysis practice using the Python standard library, a synthetic CSV, and four exercises.
 - [PYnative - Python Exercises](https://pynative.com/python-exercises-with-solutions/) - Topic-organized exercises and quizzes.
 - [Practice Python](https://www.practicepython.org/) - 30+ beginner exercises, each with a solution.
 - [w3resource - Python Exercises](https://www.w3resource.com/python-exercises/) - A large, categorized collection.
